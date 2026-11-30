@@ -1,6 +1,14 @@
 const articles = [
   
- {
+  {
+    "headline": "📊 Prehab2Rehab auf der ISPOR Europe 2026",
+    "date": "30.11.2026",
+    "image": "19-ISPOR-2026-Andrews.png",
+    "text": "Im November präsentierten wir auf der ISPOR Europe 2026 in Wien eine vergleichende Analyse der österreichischen eHealth-Strategie mit Fokus auf den Versorgungspfad von der Prähabilitation bis zur Rehabilitation. Unsere zentralen Erkenntnisse findet ihr im Post. 👇",
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7533213265657761794",
+    "videoUrl": ""
+  },
+  {
     "headline": "🗞️ Pressebericht: Studie in Bad Vigaun",
     "date": "20.10.2026",
     "image": "18-BV-OEKZ.png",
