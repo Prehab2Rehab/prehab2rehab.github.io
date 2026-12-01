@@ -1,6 +1,14 @@
 const articles = [
   
   {
+    "headline": "📊 Prehab2Rehab at ISPOR Europe 2026",
+    "date": "30.11.2026",
+    "image": "19-ISPOR-2026-Andrews.png",
+    "text": "In November we presented a comparative analysis of the Austrian eHealth strategy at ISPOR Europe 2026 in Vienna, focusing on the care pathway from prehabilitation to rehabilitation. Find our key findings in the post. 👇",
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7533213265657761794",
+    "videoUrl": ""
+  },
+  {
     "headline": "🗞️ Press Report: Study in Bad Vigaun",
     "date": "20.10.2026",
     "image": "18-BV-OEKZ.png",
