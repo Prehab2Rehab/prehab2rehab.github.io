@@ -1,6 +1,14 @@
 const articles = [
   
   {
+    "headline": "📄 First Study Protocol Published",
+    "date": "17.12.2026",
+    "image": "20-Kniegelenksersatz-Studienprotokoll.png",
+    "text": "The study protocol of our joint feasibility study with Medizinisches Zentrum Bad Vigaun has been published in the journal Contemporary Clinical Trials. It shows how patients can be prepared for knee replacement surgery within just 10 to 14 days with digital support. More in the post!",
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539239785849167872",
+    "videoUrl": ""
+  },
+  {
     "headline": "📊 Prehab2Rehab at ISPOR Europe 2026",
     "date": "30.11.2026",
     "image": "19-ISPOR-2026-Andrews.png",
