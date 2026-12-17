@@ -1,6 +1,14 @@
 const articles = [
   
   {
+    "headline": "📄 Erstes Studienprotokoll veröffentlicht",
+    "date": "17.12.2026",
+    "image": "20-Kniegelenksersatz-Studienprotokoll.png",
+    "text": "Das Studienprotokoll unserer gemeinsamen Machbarkeitsstudie mit dem Medizinischen Zentrum Bad Vigaun ist im Journal Contemporary Clinical Trials erschienen. Es zeigt, wie Patient:innen in nur 10 bis 14 Tagen digital unterstützt auf eine Kniegelenksersatz-Operation vorbereitet werden. Mehr dazu im Post!",
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539239785849167872",
+    "videoUrl": ""
+  },
+  {
     "headline": "📊 Prehab2Rehab auf der ISPOR Europe 2026",
     "date": "30.11.2026",
     "image": "19-ISPOR-2026-Andrews.png",
