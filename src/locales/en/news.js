@@ -1,5 +1,12 @@
 const articles = [
-  
+    {
+    "headline": "🎄 Prehab2Rehab 2026: A Year of Milestones!",
+    "date": "21.12.2026",
+    "image": "21-Rueckblick-2026.png",
+    "text": "All three feasibility studies are underway, and more than 55 patients have already participated in our programmes. We’ve also shared our first findings at international conferences. A big thank you to all our partners, clinical teams and participating patients! 🙏 Wishing everyone a Merry Christmas and a Happy New Year!",
+    "linkedinUrl": "https://lnkd.in/p/ewsVQ3FG",
+    "videoUrl": ""
+  },
   {
     "headline": "📄 First Study Protocol Published",
     "date": "17.12.2026",
